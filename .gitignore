@@ -1,0 +1,6 @@
+cache/
+out*/
+evals_run.txt
+__pycache__/
+*.pyc
+.DS_Store

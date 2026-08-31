@@ -1,0 +1,476 @@
+[
+  {
+    "seed": 11,
+    "policies": {
+      "cover_2w": {
+        "skus": 120,
+        "fill_rate": 0.7398538456358457,
+        "day_service": 0.8339120370370371,
+        "lost_units": 95916.8,
+        "lost_revenue": 2588896.0985281076,
+        "avg_inventory_units": 3934.0,
+        "avg_inventory_value": 46081.49,
+        "orders": 4312,
+        "turns": 65.79932431052525
+      },
+      "cover_3w": {
+        "skus": 120,
+        "fill_rate": 0.859523048448994,
+        "day_service": 0.914212962962963,
+        "lost_units": 51794.3,
+        "lost_revenue": 1397883.6390456231,
+        "avg_inventory_units": 8497.7,
+        "avg_inventory_value": 98149.82,
+        "orders": 4236,
+        "turns": 32.72413793103449
+      },
+      "cover_4w": {
+        "skus": 120,
+        "fill_rate": 0.91964779918185,
+        "day_service": 0.9523842592592593,
+        "lost_units": 29626.1,
+        "lost_revenue": 794492.4620255494,
+        "avg_inventory_units": 14059.4,
+        "avg_inventory_value": 166509.53,
+        "orders": 4106,
+        "turns": 21.040949119563688
+      },
+      "cover_6w": {
+        "skus": 120,
+        "fill_rate": 0.9573211289034191,
+        "day_service": 0.9731018518518518,
+        "lost_units": 15735.8,
+        "lost_revenue": 412723.58167104307,
+        "avg_inventory_units": 26919.8,
+        "avg_inventory_value": 331373.24,
+        "orders": 3818,
+        "turns": 12.12970298955057
+      },
+      "cover_8w": {
+        "skus": 120,
+        "fill_rate": 0.9680659604639957,
+        "day_service": 0.9786342592592593,
+        "lost_units": 11774.2,
+        "lost_revenue": 292279.56707914337,
+        "avg_inventory_units": 40608.8,
+        "avg_inventory_value": 509431.3,
+        "orders": 3565,
+        "turns": 8.154386585221767
+      },
+      "naive_reorder": {
+        "skus": 120,
+        "fill_rate": 0.815073127173758,
+        "day_service": 0.8876157407407408,
+        "lost_units": 68183.2,
+        "lost_revenue": 1578452.6671279785,
+        "avg_inventory_units": 4470.9,
+        "avg_inventory_value": 61601.65,
+        "orders": 4314,
+        "turns": 60.08172881954225
+      },
+      "agent_95_blind": {
+        "skus": 120,
+        "fill_rate": 0.8989345887808261,
+        "day_service": 0.9498842592592592,
+        "lost_units": 37263.2,
+        "lost_revenue": 879040.1972323549,
+        "avg_inventory_units": 10795.2,
+        "avg_inventory_value": 152605.95,
+        "orders": 4058,
+        "turns": 27.890275522870507
+      },
+      "agent_95_raw": {
+        "skus": 120,
+        "fill_rate": 0.919151830459574,
+        "day_service": 0.9501157407407408,
+        "lost_units": 29809.0,
+        "lost_revenue": 710387.129896157,
+        "avg_inventory_units": 7700.0,
+        "avg_inventory_value": 106282.84,
+        "orders": 4271,
+        "turns": 39.21959188012605
+      },
+      "agent_90": {
+        "skus": 120,
+        "fill_rate": 0.9207021565716952,
+        "day_service": 0.946875,
+        "lost_units": 29237.4,
+        "lost_revenue": 698181.6589571567,
+        "avg_inventory_units": 6606.1,
+        "avg_inventory_value": 88606.96,
+        "orders": 4260,
+        "turns": 47.24262906941522
+      },
+      "agent_95": {
+        "skus": 120,
+        "fill_rate": 0.9277108539047002,
+        "day_service": 0.9538657407407407,
+        "lost_units": 26653.3,
+        "lost_revenue": 638471.2756906592,
+        "avg_inventory_units": 7310.7,
+        "avg_inventory_value": 97388.38,
+        "orders": 4259,
+        "turns": 42.57907115641506
+      },
+      "agent_98": {
+        "skus": 120,
+        "fill_rate": 0.9327488997210238,
+        "day_service": 0.957962962962963,
+        "lost_units": 24795.7,
+        "lost_revenue": 593929.4224914869,
+        "avg_inventory_units": 7920.0,
+        "avg_inventory_value": 104751.08,
+        "orders": 4265,
+        "turns": 37.28366316055437
+      },
+      "agent_99": {
+        "skus": 120,
+        "fill_rate": 0.9340933547253482,
+        "day_service": 0.9588425925925926,
+        "lost_units": 24300.0,
+        "lost_revenue": 583114.9499546615,
+        "avg_inventory_units": 8127.4,
+        "avg_inventory_value": 107236.29,
+        "orders": 4270,
+        "turns": 35.98305715571163
+      }
+    },
+    "forecast": {
+      "naive": 0.7227812605330074,
+      "seasonal_naive": 0.3852815854392258,
+      "moving_average": 0.2718533250946014,
+      "agent (per-SKU selection)": 0.23108251406888963
+    },
+    "methods_chosen": {
+      "seasonal_ses": 11,
+      "croston_sba": 33,
+      "moving_average": 43,
+      "ses": 8,
+      "seasonal_naive": 22,
+      "theta": 3
+    },
+    "censoring": {
+      "flagged": 3179,
+      "hidden_days": 4514,
+      "hits": 2465,
+      "precision": 0.775,
+      "recall": 0.546
+    }
+  },
+  {
+    "seed": 23,
+    "policies": {
+      "cover_2w": {
+        "skus": 120,
+        "fill_rate": 0.7663109659151873,
+        "day_service": 0.840625,
+        "lost_units": 94454.6,
+        "lost_revenue": 1924473.5084169954,
+        "avg_inventory_units": 4274.4,
+        "avg_inventory_value": 55967.12,
+        "orders": 4519,
+        "turns": 66.5978482156127
+      },
+      "cover_3w": {
+        "skus": 120,
+        "fill_rate": 0.8725328835936342,
+        "day_service": 0.9168518518518518,
+        "lost_units": 51520.9,
+        "lost_revenue": 1045256.161360473,
+        "avg_inventory_units": 9701.8,
+        "avg_inventory_value": 122625.98,
+        "orders": 4449,
+        "turns": 31.98856010975807
+      },
+      "cover_4w": {
+        "skus": 120,
+        "fill_rate": 0.9221843629373518,
+        "day_service": 0.9480324074074075,
+        "lost_units": 31452.3,
+        "lost_revenue": 646355.7896293919,
+        "avg_inventory_units": 16063.5,
+        "avg_inventory_value": 200612.92,
+        "orders": 4292,
+        "turns": 21.271587471980837
+      },
+      "cover_6w": {
+        "skus": 120,
+        "fill_rate": 0.9613087065704202,
+        "day_service": 0.9728703703703704,
+        "lost_units": 15638.6,
+        "lost_revenue": 315765.6329765378,
+        "avg_inventory_units": 30072.9,
+        "avg_inventory_value": 371226.2,
+        "orders": 3998,
+        "turns": 12.234881117463594
+      },
+      "cover_8w": {
+        "skus": 120,
+        "fill_rate": 0.9713653739490363,
+        "day_service": 0.9787962962962963,
+        "lost_units": 11573.8,
+        "lost_revenue": 233338.9563930277,
+        "avg_inventory_units": 45196.0,
+        "avg_inventory_value": 555228.92,
+        "orders": 3715,
+        "turns": 8.410045514184484
+      },
+      "naive_reorder": {
+        "skus": 120,
+        "fill_rate": 0.8144885529771824,
+        "day_service": 0.8817361111111112,
+        "lost_units": 74981.8,
+        "lost_revenue": 1556878.3685834075,
+        "avg_inventory_units": 4805.8,
+        "avg_inventory_value": 57244.52,
+        "orders": 4540,
+        "turns": 64.61865709892363
+      },
+      "agent_95_blind": {
+        "skus": 120,
+        "fill_rate": 0.8974855607166368,
+        "day_service": 0.9453935185185185,
+        "lost_units": 41435.3,
+        "lost_revenue": 881616.4144355571,
+        "avg_inventory_units": 11234.1,
+        "avg_inventory_value": 131511.17,
+        "orders": 4314,
+        "turns": 30.565825122188
+      },
+      "agent_95_raw": {
+        "skus": 120,
+        "fill_rate": 0.9178295822552411,
+        "day_service": 0.9450462962962963,
+        "lost_units": 33212.4,
+        "lost_revenue": 706963.1730957436,
+        "avg_inventory_units": 7770.5,
+        "avg_inventory_value": 92931.3,
+        "orders": 4499,
+        "turns": 42.965767621260234
+      },
+      "agent_90": {
+        "skus": 120,
+        "fill_rate": 0.9164829410986918,
+        "day_service": 0.9417129629629629,
+        "lost_units": 33756.7,
+        "lost_revenue": 706066.0925885583,
+        "avg_inventory_units": 7124.6,
+        "avg_inventory_value": 83809.73,
+        "orders": 4498,
+        "turns": 49.26665838543492
+      },
+      "agent_95": {
+        "skus": 120,
+        "fill_rate": 0.9254775061041215,
+        "day_service": 0.9490972222222223,
+        "lost_units": 30121.2,
+        "lost_revenue": 631896.2686450974,
+        "avg_inventory_units": 7789.6,
+        "avg_inventory_value": 91475.56,
+        "orders": 4498,
+        "turns": 45.26208741658672
+      },
+      "agent_98": {
+        "skus": 120,
+        "fill_rate": 0.9321742317957586,
+        "day_service": 0.9549074074074074,
+        "lost_units": 27414.5,
+        "lost_revenue": 580768.295578865,
+        "avg_inventory_units": 8428.2,
+        "avg_inventory_value": 98571.48,
+        "orders": 4513,
+        "turns": 40.96114435609476
+      },
+      "agent_99": {
+        "skus": 120,
+        "fill_rate": 0.9339117647540448,
+        "day_service": 0.9563657407407408,
+        "lost_units": 26712.2,
+        "lost_revenue": 565864.7481497892,
+        "avg_inventory_units": 8645.3,
+        "avg_inventory_value": 100948.09,
+        "orders": 4504,
+        "turns": 39.804498190373415
+      }
+    },
+    "forecast": {
+      "naive": 0.6872916639667109,
+      "seasonal_naive": 0.3776768188799325,
+      "moving_average": 0.28332486764486664,
+      "agent (per-SKU selection)": 0.22926956387429862
+    },
+    "methods_chosen": {
+      "moving_average": 32,
+      "croston_sba": 44,
+      "ses": 9,
+      "seasonal_naive": 15,
+      "seasonal_ses": 11,
+      "theta": 9
+    },
+    "censoring": {
+      "flagged": 2836,
+      "hidden_days": 4128,
+      "hits": 2091,
+      "precision": 0.737,
+      "recall": 0.507
+    }
+  },
+  {
+    "seed": 47,
+    "policies": {
+      "cover_2w": {
+        "skus": 120,
+        "fill_rate": 0.7694760957209892,
+        "day_service": 0.833125,
+        "lost_units": 103182.9,
+        "lost_revenue": 1897592.523957973,
+        "avg_inventory_units": 4998.3,
+        "avg_inventory_value": 50129.3,
+        "orders": 4505,
+        "turns": 70.55299718571624
+      },
+      "cover_3w": {
+        "skus": 120,
+        "fill_rate": 0.879437057004324,
+        "day_service": 0.9158101851851852,
+        "lost_units": 53964.2,
+        "lost_revenue": 1004163.7605095151,
+        "avg_inventory_units": 10984.4,
+        "avg_inventory_value": 110734.51,
+        "orders": 4431,
+        "turns": 34.13754558083001
+      },
+      "cover_4w": {
+        "skus": 120,
+        "fill_rate": 0.9286319847644849,
+        "day_service": 0.9497453703703703,
+        "lost_units": 31944.5,
+        "lost_revenue": 587187.2810389308,
+        "avg_inventory_units": 18115.7,
+        "avg_inventory_value": 182762.86,
+        "orders": 4291,
+        "turns": 21.445245901639346
+      },
+      "cover_6w": {
+        "skus": 120,
+        "fill_rate": 0.9645520214334854,
+        "day_service": 0.9729166666666667,
+        "lost_units": 15866.6,
+        "lost_revenue": 285960.8996909264,
+        "avg_inventory_units": 33916.1,
+        "avg_inventory_value": 343188.49,
+        "orders": 4058,
+        "turns": 12.230020127417585
+      },
+      "cover_8w": {
+        "skus": 120,
+        "fill_rate": 0.9740784087250609,
+        "day_service": 0.9792592592592593,
+        "lost_units": 11602.6,
+        "lost_revenue": 206681.54315045915,
+        "avg_inventory_units": 50536.6,
+        "avg_inventory_value": 512257.46,
+        "orders": 3814,
+        "turns": 8.56635528449008
+      },
+      "naive_reorder": {
+        "skus": 120,
+        "fill_rate": 0.8175362157094893,
+        "day_service": 0.8824074074074074,
+        "lost_units": 81671.1,
+        "lost_revenue": 1467799.7671093044,
+        "avg_inventory_units": 5156.6,
+        "avg_inventory_value": 52991.77,
+        "orders": 4527,
+        "turns": 68.45850931167357
+      },
+      "agent_95_blind": {
+        "skus": 120,
+        "fill_rate": 0.9008827779904486,
+        "day_service": 0.9460879629629629,
+        "lost_units": 44365.1,
+        "lost_revenue": 778258.242374824,
+        "avg_inventory_units": 11743.9,
+        "avg_inventory_value": 121736.78,
+        "orders": 4339,
+        "turns": 29.8361195208635
+      },
+      "agent_95_raw": {
+        "skus": 120,
+        "fill_rate": 0.9230388232650139,
+        "day_service": 0.945300925925926,
+        "lost_units": 34448.0,
+        "lost_revenue": 614683.8073691038,
+        "avg_inventory_units": 8546.4,
+        "avg_inventory_value": 87502.24,
+        "orders": 4458,
+        "turns": 45.757282893828524
+      },
+      "agent_90": {
+        "skus": 120,
+        "fill_rate": 0.924604856062646,
+        "day_service": 0.9436342592592593,
+        "lost_units": 33747.0,
+        "lost_revenue": 609936.1119358585,
+        "avg_inventory_units": 7563.7,
+        "avg_inventory_value": 78038.84,
+        "orders": 4504,
+        "turns": 49.83649689962887
+      },
+      "agent_95": {
+        "skus": 120,
+        "fill_rate": 0.9316627844944776,
+        "day_service": 0.949837962962963,
+        "lost_units": 30587.9,
+        "lost_revenue": 548522.3147491402,
+        "avg_inventory_units": 8314.0,
+        "avg_inventory_value": 85453.3,
+        "orders": 4486,
+        "turns": 45.170755668716076
+      },
+      "agent_98": {
+        "skus": 120,
+        "fill_rate": 0.9373926508535457,
+        "day_service": 0.9552777777777778,
+        "lost_units": 28023.2,
+        "lost_revenue": 495983.6864917318,
+        "avg_inventory_units": 8979.4,
+        "avg_inventory_value": 92154.68,
+        "orders": 4493,
+        "turns": 42.77138015620496
+      },
+      "agent_99": {
+        "skus": 120,
+        "fill_rate": 0.9390130050663721,
+        "day_service": 0.9567129629629629,
+        "lost_units": 27297.9,
+        "lost_revenue": 481271.15545869427,
+        "avg_inventory_units": 9204.9,
+        "avg_inventory_value": 94292.94,
+        "orders": 4502,
+        "turns": 41.467680198083244
+      }
+    },
+    "forecast": {
+      "naive": 0.705205091670499,
+      "seasonal_naive": 0.3559605382474112,
+      "moving_average": 0.2598301554797239,
+      "agent (per-SKU selection)": 0.21288423257511652
+    },
+    "methods_chosen": {
+      "ses": 9,
+      "theta": 8,
+      "moving_average": 41,
+      "seasonal_naive": 16,
+      "croston_sba": 30,
+      "seasonal_ses": 16
+    },
+    "censoring": {
+      "flagged": 2859,
+      "hidden_days": 4241,
+      "hits": 2121,
+      "precision": 0.742,
+      "recall": 0.5
+    }
+  }
+]
