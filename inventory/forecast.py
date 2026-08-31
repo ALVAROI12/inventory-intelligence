@@ -6,7 +6,7 @@ knowing how wrong each one usually is. A reorder point needs a distribution, not
 a number, so every method is paired with the empirical spread of its own past
 errors rather than an assumed normal.
 
-Pure standard library -- no numpy -- so the whole thing runs anywhere.
+Pure standard library - no numpy - so the whole thing runs anywhere.
 """
 
 import math
@@ -15,7 +15,7 @@ import statistics
 WEEK = 7
 
 
-# -- methods: history (list of floats) -> list of `horizon` forecasts ----------
+# - methods: history (list of floats) -> list of `horizon` forecasts ----------
 
 def naive(history, horizon):
     last = history[-1] if history else 0.0
@@ -129,7 +129,7 @@ METHODS = {
     "theta": theta,
 }
 
-# Reference baselines -- what the agent has to beat, not what it may use.
+# Reference baselines - what the agent has to beat, not what it may use.
 BASELINES = ("naive", "seasonal_naive", "moving_average")
 
 # What the agent may actually choose. `naive` is excluded on purpose: repeating the
@@ -140,7 +140,7 @@ AGENT_METHODS = ("seasonal_naive", "moving_average", "ses", "croston_sba",
                  "seasonal_ses", "theta")
 
 
-# -- error measures -----------------------------------------------------------
+# - error measures -----------------------------------------------------------
 
 def mae(actual, predicted):
     if not actual:
@@ -150,7 +150,7 @@ def mae(actual, predicted):
 
 def wape(actual, predicted):
     """Absolute error as a share of actual volume. Survives zero days, which MAPE
-    does not -- and retail demand is mostly zero days."""
+    does not - and retail demand is mostly zero days."""
     total = sum(abs(a) for a in actual)
     if total == 0:
         return 0.0 if not any(predicted) else 1.0
@@ -177,7 +177,7 @@ def bias(actual, predicted):
     return sum(p - a for a, p in zip(actual, predicted)) / float(len(actual))
 
 
-# -- backtesting --------------------------------------------------------------
+# - backtesting --------------------------------------------------------------
 
 def rolling_origin(units, horizon, folds=4, min_train=90, step=None):
     """Fold boundaries for evaluating on data the method has not seen.
@@ -229,7 +229,7 @@ def evaluate_method(units, method_name, horizon, folds=6, min_train=90):
 
 
 def select_method(units, horizon, candidates=None, folds=6, min_train=90):
-    """Pick the method whose past mistakes on THIS series were smallest -- measured
+    """Pick the method whose past mistakes on THIS series were smallest - measured
     on lead-time totals, not on daily error.
 
     This matters more than it sounds. On a SKU that is 80% zero days, the forecast
@@ -239,7 +239,7 @@ def select_method(units, horizon, candidates=None, folds=6, min_train=90):
 
     The number the reorder point consumes is total demand over a lead time, so that
     is what selection is scored on. Daily MASE and WAPE are still reported, because
-    they are what a forecasting audience expects to see -- they are just not what
+    they are what a forecasting audience expects to see - they are just not what
     picks the model.
     """
     candidates = candidates or list(AGENT_METHODS)
@@ -282,7 +282,7 @@ def deflate_promotions(units, promo_days):
     """Split a series into an everyday rate and a promotion multiplier.
 
     The baseline has to be fitted on non-promotion days. Leaving past promotions in
-    raises the everyday forecast -- over-ordering on the 340 quiet days to be ready
+    raises the everyday forecast - over-ordering on the 340 quiet days to be ready
     for the 25 loud ones. Computed once per plan and reused across every backtest
     fold, both because it is expensive and because a lift that drifts fold to fold
     would make the error distribution meaningless.
@@ -313,7 +313,7 @@ def lead_time_distribution(units, horizon, method_name, folds=20, min_train=90,
 
     Safety stock needs the distribution of demand over a lead time, and the honest
     estimate of that spread is how far this method's own lead-time totals have
-    missed on this series before -- not a normal fitted to daily noise, which
+    missed on this series before - not a normal fitted to daily noise, which
     understates every intermittent SKU.
     """
     # One deflation for the whole call: the lift is a property of the SKU, not of

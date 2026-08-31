@@ -32,7 +32,7 @@ class Sku:
 class DemandSeries:
     """Daily units for one SKU over a contiguous date range, zeros included.
 
-    Zeros are the point. Retail demand is intermittent -- a SKU that sold on 40 of
+    Zeros are the point. Retail demand is intermittent - a SKU that sold on 40 of
     900 days is normal, and a series that silently skips its zero days will make
     every forecaster look good and every safety stock too small.
     """
@@ -76,7 +76,7 @@ class Dataset:
     end: dt.date
     notes: Dict[str, object] = field(default_factory=dict)
     # Day indices on promotion, per SKU. This is a plan the retailer owns, past and
-    # future alike -- not something to be inferred and not part of the answer key.
+    # future alike - not something to be inferred and not part of the answer key.
     promotions: Dict[str, List[int]] = field(default_factory=dict)
 
     def horizon_days(self):

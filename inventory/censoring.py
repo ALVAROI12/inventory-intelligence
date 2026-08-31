@@ -51,7 +51,7 @@ def detect(units, alpha=0.005, min_run=3, max_run=28, min_rate=1.0, warmup=14):
     """Indices whose zero is more likely an empty shelf than a quiet day.
 
     `max_run` is the important one. A product that has sold nothing for eight
-    months is not waiting on a delivery -- it has been delisted, or the supplier is
+    months is not waiting on a delivery - it has been delisted, or the supplier is
     gone. Treating that as censored demand and refilling it invents an entire
     year of sales for something nobody can buy, and the buy plan follows. Runs
     longer than a month are left alone and surface as dead stock instead.

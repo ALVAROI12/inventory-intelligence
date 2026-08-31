@@ -1,6 +1,6 @@
 """From a forecast to an order.
 
-The forecast is not the deliverable -- the order is. This turns a demand
+The forecast is not the deliverable - the order is. This turns a demand
 distribution over a lead time into three numbers a buyer can act on: when to
 reorder, how much to hold against being wrong, and how many units to buy given
 the case pack and minimum the supplier insists on.

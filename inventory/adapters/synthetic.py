@@ -4,8 +4,8 @@ Real transaction logs show what was *sold*, which is not what was *demanded*: on
 day a SKU is out of stock, observed sales are censored and the forecaster is being
 trained on the retailer's own failure. No public dataset labels those days.
 
-So the generator keeps both series -- true demand and the censored sales a POS would
-have recorded -- plus the promotion calendar, the price history and the demand
+So the generator keeps both series - true demand and the censored sales a POS would
+have recorded - plus the promotion calendar, the price history and the demand
 changepoints. That is what makes it possible to score whether an agent recovers
 demand it never saw.
 """

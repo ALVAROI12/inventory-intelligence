@@ -6,8 +6,8 @@ policies here are judged the way the business judges them: how much demand they
 served, and how much stock they had to hold to serve it.
 
 The setup is deliberately honest in one respect that matters. Every policy sees
-only the sales history a POS would have recorded -- censored on the days stock ran
-out -- and every policy is scored against true demand, including the demand it
+only the sales history a POS would have recorded - censored on the days stock ran
+out - and every policy is scored against true demand, including the demand it
 never got to observe.
 """
 
@@ -57,13 +57,13 @@ class Result:
 
     @property
     def turns(self):
-        """Annualised inventory turns -- how many times the shelf emptied."""
+        """Annualised inventory turns - how many times the shelf emptied."""
         if self.average_on_hand <= 0:
             return 0.0
         return (self.served / self.days) * 365.0 / self.average_on_hand
 
 
-# -- policies -----------------------------------------------------------------
+# - policies -----------------------------------------------------------------
 # Each takes the observed history so far and the current position, and returns
 # units to order today.
 
@@ -130,14 +130,14 @@ POLICIES = {
 }
 
 
-# -- the simulation -----------------------------------------------------------
+# - the simulation -----------------------------------------------------------
 
 def simulate_sku(sku, true_demand, observed, policy, policy_name, start_index,
                  review_days=7, promo_days=()):
     """Walk the period forward one day at a time.
 
     Ordering happens on review days; stock arrives after the lead time; demand
-    that arrives with an empty shelf is lost, not backordered -- which is how
+    that arrives with an empty shelf is lost, not backordered - which is how
     retail actually behaves.
     """
     result = Result(sku=sku.sku, policy=policy_name, unit_cost=sku.unit_cost,

@@ -7,7 +7,7 @@ Three things are reported, because a forecast score alone tells a buyer nothing:
 
   1. Forecast accuracy against the standard baselines, on lead-time cover error.
   2. The service-versus-inventory frontier. A policy is only better if it serves
-     more demand from less stock -- matching one number while ignoring the other
+     more demand from less stock - matching one number while ignoring the other
      is how inventory projects get sold and then quietly abandoned.
   3. Whether the stockout detector finds the days the retailer's own history hid.
 """

@@ -40,7 +40,7 @@ def find_censored_history(dataset, min_days=10):
         lost = rate * len(flagged)
         out.append(Finding(
             kind="censored_history", severity="HIGH", sku=code,
-            summary="%d day(s) look like an empty shelf, not quiet demand -- roughly "
+            summary="%d day(s) look like an empty shelf, not quiet demand - roughly "
                     "%.0f units of demand never reached the till"
                     % (len(flagged), lost),
             value=lost * sku.unit_price / 100.0,
@@ -120,7 +120,7 @@ def find_promotions_that_do_nothing(dataset, min_promo_days=10):
         promoted_units = sum(series.units[i] for i in promo_days if i < len(series.units))
         out.append(Finding(
             kind="promotion_without_lift", severity="MEDIUM", sku=code,
-            summary="%d promotion days moved %.2fx normal volume -- effectively no lift"
+            summary="%d promotion days moved %.2fx normal volume - effectively no lift"
                     % (len(promo_days), lift),
             value=promoted_units * (sku.unit_price - sku.unit_cost) * 0.2 / 100.0,
             detail=["discount is being given to demand that was going to arrive anyway"]))
@@ -137,7 +137,7 @@ def find_margin_problems(dataset, floor=0.05):
         series = dataset.series[code]
         out.append(Finding(
             kind="margin_leak", severity="HIGH", sku=code,
-            summary="sells at %s against a cost of %s -- %.1f%% margin"
+            summary="sells at %s against a cost of %s - %.1f%% margin"
                     % (_money(sku.unit_price), _money(sku.unit_cost), 100 * sku.margin),
             value=series.total() * max(0, sku.unit_cost - sku.unit_price) / 100.0))
     return out

@@ -94,7 +94,7 @@ def write_outputs(out_dir, dataset, plans, chosen, findings, elapsed):
 
 def _write_report(out_dir, dataset, summary, plans, findings):
     info = summary["dataset"]
-    lines = ["# Buy plan -- %s" % dataset.name, "",
+    lines = ["# Buy plan - %s" % dataset.name, "",
              "%d SKUs over %d days (%s to %s)." % (info["skus"], info["days"],
                                                    info["start"], info["end"]),
              "", "| | |", "|---|---:|",
@@ -121,7 +121,7 @@ def _write_report(out_dir, dataset, summary, plans, findings):
     if not findings:
         lines.append("None.")
     for finding in findings[:25]:
-        lines.append("- **%s** `%s` ($%s) -- %s"
+        lines.append("- **%s** `%s` ($%s) - %s"
                      % (finding.severity, finding.sku,
                         "{:,.0f}".format(finding.value), finding.summary))
     if len(findings) > 25:

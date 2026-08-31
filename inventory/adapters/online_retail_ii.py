@@ -1,4 +1,4 @@
-"""UCI Online Retail II -- a real, public, and genuinely dirty transaction log.
+"""UCI Online Retail II - a real, public, and genuinely dirty transaction log.
 
 Two years of a UK gift wholesaler: 1,067,371 lines, Dec 2009 to Dec 2011. It is
 useful here precisely because it has not been cleaned. Cancellations appear as
